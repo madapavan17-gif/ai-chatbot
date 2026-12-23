@@ -44,7 +44,7 @@ Python 3.13 · Flask · Google Gemini API (`google-genai`) · Gemini embeddings 
 
 2. **Clone and install**
    ```bash
-   git clone https://github.com/<your-username>/ai-chatbot.git
+   git clone https://github.com/madapavan17-gif/ai-chatbot.git
    cd ai-chatbot
    python -m venv .venv
    .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
